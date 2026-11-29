@@ -3,8 +3,8 @@ class PunkRecords < Formula
 
   desc "Sync AI agent memories (CLAUDE.md, AGENTS.md, rules) across machines"
   homepage "https://github.com/gablooge/punk-records"
-  url "https://files.pythonhosted.org/packages/57/b6/fb4a64bb459a8d6437ae3015f7295279ad7b8ab533a14a9d00f8d74eed29/punk_records-0.7.0.tar.gz"
-  sha256 "c3979a54d8116bf79287d2cc41cf5ba56cb693e410f8d390d0f78ae4592ee61a"
+  url "https://files.pythonhosted.org/packages/92/09/50d9486147baa30f59e6993f38d5be122e35cf7795b8b25140c8caf4765c/punk_records-0.8.0.tar.gz"
+  sha256 "def4eafef32d532c34694e7f7c6be98a0cfe965bd352e1762db143b69153793e"
   license "MIT"
 
   depends_on "python@3.15"
